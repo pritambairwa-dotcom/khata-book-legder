@@ -1,0 +1,6 @@
+{
+  "name": "Khata Book",
+  "description": "A native, offline traditional ledger manager to track business credits and payments (Udhaar & Receipts) with English & Hindi labels and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
